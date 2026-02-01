@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Mi Pham</title>
+    <link rel="stylesheet" href="./assets/style.css">
+    <link rel="stylesheet" href="./assets/fontawesome-free-7.0.0-web/css/all.min.css">
+</head>
+<body>
+  <div class="auth-wrapper auth-wrapper--active">
+    <div class="auth-card">
+      <div class="remove">
+        <i class="remove_icon fa-solid fa-xmark"></i>
+      </div>
+      <h1>Welcome</h1>
+      <!-- Tabs -->
+      <div class="tabs">
+        <button id="tab__registry" class="tab active">Sign Up</button>
+        <button id="tab__login" class="tab">Login</button>
+      </div>
+  
+      <!-- forrm registry -->
+      <form id="formRegister" class="form active_form">
+  
+        <div class="form-group">
+          <label>Email</label>
+          <div class="input-box">
+            <span class="material-symbols-outlined"></span>
+            <input id="email" type="email" name="email" placeholder="Nhap vao email@.com cua ban...">
+          </div>
+          <span class="form-Messege"></span>
+        </div>
+  
+        <div class="form-group">
+          <div class="label-row">
+            <label>Password</label>
+            <a href="#" class="link">Forgot password?</a>
+          </div>
+          <div class="input-box">
+            <input id="password" type="password" name="password" placeholder="Nhập vào password...">
+            <span class="material-symbols-outlined eye">
+              <i class="fa-solid fa-eye"></i>
+            </span>
+          </div>
+          <span class="form-Messege"></span>
+        </div>
+        <div class="form-group">
+          <div class="input-box">
+            <input id="confirm-password" type="password" name="confirm" placeholder="Xac nhan lại password....">
+            <span class="material-symbols-outlined eye">
+              <i class="fa-solid fa-eye"></i>
+            </span>
+          </div>
+          <span class="form-Messege"></span>
+        </div>
+  
+        <div class="options">
+          <label class="checkbox">
+            <input type="checkbox">
+            Remember me for 30 days
+          </label>
+        </div>
+  
+        <button class="btn-primary">Registry</button>
+  
+        <div class="divider">
+          <span>OR CONTINUE WITH</span>
+        </div>
+  
+        <div class="social-login">
+          <button class="btn-social">
+            <img src="https://www.svgrepo.com/show/475656/google-color.svg" alt="">
+            Google
+          </button>
+          <button class="btn-social">
+            <img src="https://www.svgrepo.com/show/475654/github-color.svg" alt="">
+            GitHub
+          </button>
+        </div>
+  
+      </form>
+      <!-- Login Form -->
+      <form id="formLogin" method="post" class="form ">
+  
+        <div class="form-group">
+          <label>Email</label>
+          <div class="input-box">
+            <span class="material-symbols-outlined"></span>
+            <input id="login-email" type="email" name="email" placeholder="Nhap vao email@.com cua ban...">
+          </div>
+          <span class="form-Messege"></span>
+        </div>
+  
+        <div class="form-group">
+          <div class="label-row">
+            <label>Password</label>
+            <a href="#" class="link">Forgot password?</a>
+          </div>
+          <div class="input-box">
+            <input id="login-password" type="password" name="password" placeholder="Nhap vao password...">
+            <span class="material-symbols-outlined eye">
+              <i class="fa-solid fa-eye"></i>
+            </span>
+          </div>
+          <span class="form-Messege"></span>
+        </div>
+  
+        <div class="options">
+          <label class="checkbox">
+            <input type="checkbox">
+            Remember me for 30 days
+          </label>
+        </div>
+  
+        <button class="btn-primary">Login</button>
+  
+        <div class="divider">
+          <span>OR CONTINUE WITH</span>
+        </div>
+  
+        <div class="social-login">
+          <button class="btn-social">
+            <img src="https://www.svgrepo.com/show/475656/google-color.svg" alt="">
+            Google
+          </button>
+          <button class="btn-social">
+            <img src="https://www.svgrepo.com/show/475654/github-color.svg" alt="">
+            GitHub
+          </button>
+        </div>
+  
+      </form>
+  
+    </div>
+  </div>
+  <!-- layout home -->
+  <div class="home_page">
+        <header class="site-header">
+            <!-- Top bar -->
+            <div class="site-header__top">
+              <div class="site-header__top-item">
+                MIỄN PHÍ SHIP HÓA ĐƠN TỪ 400K
+              </div>
+              <div class="site-header__top-item">
+                CAM KẾT HÀNG CHÍNH HÃNG
+              </div>
+              <div class="site-header__top-item site-header__top-item--highlight">
+                SPECIAL OFFER SALE UP TO 60% OFF
+              </div>
+              <div class="site-header__top-item">
+                LỊCH LIVESTREAM: THỨ 3 - 5 - 6 - 7
+              </div>
+            </div>
+          
+            <!-- Main header -->
+            <div class="site-header__main">
+              <!-- Logo -->
+              <div class="site-header__logo">
+                <a href="/">
+                  <img src="./assets/img/z7400716776073_b12ba841182b3f23a5ed51d25d1e88d9.jpg" alt="LOGO">
+                </a>
+              </div>
+          
+              <!-- Search -->
+              <div class="site-header__search">
+                <input type="text"class="site-header__search-input"placeholder="Bạn đang tìm gì..."/>
+                <i class="site-header__search--icon fa-solid fa-magnifying-glass"></i>
+              </div>
+          
+              <!-- Actions -->
+              <div class="site-header__actions">
+                <i class="site-header__actions--icon fa-solid fa-user"></i>
+                ACCOUNT
+              </div>
+            </div>
+          
+            <!-- Navigation -->
+            <nav class="site-header__nav">
+              <div class="site-header__category">
+                ☰ DANH MỤC SẢN PHẨM
+              </div>
+          
+              <ul class="site-header__menu">
+                <li class="site-header__menu-item">
+                  <a href="#">THƯƠNG HIỆU</a>
+                </li>
+                <!-- <ul class="menu__items">
+                  <li class="menu__items--item">THE WHOO</li>
+                  <li class="menu__items--item">THE WIEGHT</li>
+                  <li class="menu__items--item">LEVENT</li>
+                  <li class="menu__items--item">SWEATER</li>
+                  <li class="menu__items--item">JEAN</li>
+                </ul> -->
+                <li class="site-header__menu-item">
+                  <a href="#">CHĂM SÓC DA MẶT</a>
+                </li>
+                <li class="site-header__menu-item">
+                  <a href="#">TRANG ĐIỂM</a>
+                </li>
+                <li class="site-header__menu-item">
+                  <a href="#">CHĂM SÓC CƠ THỂ</a>
+                </li>
+                <li class="site-header__menu-item">
+                  <a href="#">CHĂM SÓC TÓC</a>
+                </li>
+                <li class="site-header__menu-item">
+                  <a href="#">THỰC PHẨM CHỨC NĂNG</a>
+                </li>
+              </ul>
+            </nav>
+        </header>
+        
+        <div class="main">
+          <div class="slider-container">
+              <button class="nav prev">&#10094;</button>
+          
+              <div class="slider">
+                  <div class="slider-track">
+                      <img src="./assets/img/images.jpg" alt="">
+                      <img src="./assets/img/12-loai-my-pham-se-anh-huong-den-suc-khoe-neu-dung-qua-nhieu-2.jpg" alt="">
+                      <img src="./assets/img/cac-thuong-hieu-my-pham-noi-tieng-1.webp" alt="">
+                      <img src="./assets/img/thiet-ke-banner-my-pham37.jpg" alt="">
+                      <img src="./assets/img/58c4ac9179ac4f459cca64e0318d0f65-5339.jpeg" alt="">
+                  </div>
+              </div>
+              <button class="nav next">&#10095;</button>
+          </div>
+          <div class="main__img">
+            <img src="./assets/img/thiet-ke-banner-my-pham37.jpg" alt="">
+            <div class="text__content">
+              <div class="main__img--come">
+                <h1> Chào mừng </h1>
+                <span>bạn đến với thiên đường mỹ phẩm !</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+        <!-- footer -->
+        <footer class="footer">
+          <div class="footer-grid">
+            <div>
+              <h3>Vinh Store</h3>
+              <p>Pure luxury, clean ingredients. Beauty without compromise.</p>
+            </div>
+        
+            <div>
+              <h4>Collections</h4>
+              <a href="#">Skincare Essence</a>
+              <a href="#">Color Cosmetics</a>
+              <a href="#">Fragrance House</a>
+            </div>
+        
+            <div>
+              <h4>Support</h4>
+              <a href="#">Contact Us</a>
+              <a href="#">Shipping Policy</a>
+              <a href="#">Returns</a>
+            </div>
+        
+            <div>
+              <h4>Join the Glow</h4>
+              <input placeholder="Email address">
+              <button class="btn-primary small">Join</button>
+            </div>
+          </div>
+        
+          <div class="footer-bottom">
+            © 2024 GLOW LUXE. All rights reserved.
+          </div>
+        </footer>
+  </div>
+  <!-- layout admin -->
+  <div class="layout active__page">
+    <div class="sidebar">
+      <div class="sidebar__brand">
+        <div class="sidebar__brand-icon">
+          <i class="fa-solid fa-store"></i>
+        </div>
+        <div class="sidebar__brand-text">
+          <h3 class="sidebar__brand-name">VINH STORE</h3>
+          <p class="sidebar__brand-role">Admin Portal</p>
+        </div>
+      </div>
+    
+      <nav class="sidebar__menu">
+        <a class="sidebar__menu-item">Dashboard</a>
+        <a class="sidebar__menu-item sidebar__menu-item--active">Products</a>
+        <a class="sidebar__menu-item">Orders</a>
+        <a class="sidebar__menu-item">Customers</a>
+        <a class="sidebar__menu-item">Analytics</a>
+      </nav>
+      <div class="sidebar__logout">
+        <i class="sidebar__logout--icon fa-solid fa-arrow-right-from-bracket"></i>
+        <span class="sidebar__logout--btn">Logout</span>
+
+      </div> 
+
+    </div>
+    <!-- main -->
+    <div class="layout__main">
+      <div class="topbar">
+        <h1 class="topbar__title">Product Management</h1>
+      
+        <div class="topbar__actions">
+          <input class="topbar__search" type="text" placeholder="Search products, SKUs..." />
+          <i class="Notification__icon fa-solid fa-bell"></i>
+          <i class="setting__icon fa-solid fa-gear"></i>
+          
+          <div class="topbar__user">
+            <img class="topbar__user-avatar" src="https://i.pravatar.cc/40" />
+            <span class="topbar__user-name">admin</span>
+          </div>
+        </div>
+      </div>
+      <!-- Dashboard -->
+      <div class="dashboard">
+        <div class="dashboard__header">
+          <h3 class="dashboard__title">Inventory Overview</h3>
+          <div class="dashboard__add">
+            <i class="add__icon fa-solid fa-plus"></i>
+            Add New Product
+          </div>
+        </div>
+        <div class="dashboard__items">
+          <div class="dashboard__cards">
+            <div class="dashboard__card dashboard__card--warning">
+              <p class="dashboard__label">Total Revenue</p>
+              <p class="dashboard__value">$0000</p>
+            </div>
+          </div>
+          <div class="dashboard__cards">
+            <div class="dashboard__card dashboard__card--warning">
+              <p class="dashboard__label">new order</p>
+              <p class="dashboard__value">0</p>
+            </div>
+          </div>
+          <div class="dashboard__cards">
+            <div class="dashboard__card dashboard__card--warning">
+              <p class="dashboard__label">active SKU</p>
+              <p class="dashboard__value">0</p>
+            </div>
+          </div>
+          <div class="dashboard__cards">
+            <div class="dashboard__card dashboard__card--warning">
+              <p class="dashboard__label">Low Stock Alerts</p>
+              <p class="dashboard__value">0</p>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+      <!-- section -->
+      <div class="product-table">
+        <div class="product-table__table">
+          <ul class="product-table__head">
+            <li>Product</li>
+            <li>Category</li>
+            <li>Price</li>
+            <li>Status</li>
+            <li>Inventory</li>
+            <li>Actions</li>
+          </ul>
+      
+          <div class="product-table__body">
+            <div id="List_product" class="product-table__row">
+              <!--  -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- forrm add new product -->
+  <div class="product-form active_forrm--product">
+    <!-- Header -->
+    <div class="product-form__header">
+      <div class="product-form__title-group">
+        <h2 class="product-form__title">Add New Product</h2>
+        <p class="product-form__subtitle">
+          Create a new entry in your luxury cosmetics catalog.
+        </p>
+      </div>
+      <div class="product-form__close">
+        <i class="fa-solid fa-xmark"></i>
+      </div>
+    </div>
+  
+    <!-- Body -->
+    <form class="product-form__body" id="addProductForm">
+      
+      <!-- Product Image -->
+      <div class="product-form__field">
+        <label class="product-form__label">Product Image</label>
+  
+        <div class="product-form__upload">
+          <input 
+            type="file"
+            class="product-form__upload-input"
+            accept="image/png, image/jpeg, image/webp"
+            name="image"
+          />
+          <div class="product-form__upload-placeholder">
+            <i class="product-form__upload-icon fa-solid fa-cloud-arrow-up"></i>
+            <p class="product-form__upload-text">
+              Click to upload or drag and drop
+            </p>
+            <span class="product-form__upload-hint">
+              PNG, JPG or WEBP (Max. 5MB)
+            </span>
+          </div>
+        </div>
+      </div>
+  
+      <!-- Product Name -->
+      <div class="product-form__field">
+        <label class="product-form__label">Product Name</label>
+        <input
+          type="text"
+          class="product-form__input product-form__input--width"
+          placeholder="e.g. Midnight Silk Night Cream"
+          name="productName"
+        />
+        <span class="product-form__message"></span>
+      </div>
+  
+      <!-- Category & Price -->
+      <div class="product-form__row">
+        <div class="product-form__field">
+          <label class="product-form__label">Category</label>
+          <select class="product-form__select product-form__input" name="category">
+            <option value="">Select Category</option>
+            <option value="skincare">Skincare</option>
+            <option value="makeup">Makeup</option>
+            <option value="haircare">Haircare</option>
+          </select>
+          <span class="product-form__message"></span>
+        </div>
+  
+        <div class="product-form__field">
+          <label class="product-form__label">Price ($)</label>
+          <input
+            type="number"
+            class="product-form__input"
+            name="price"
+            placeholder="0.00"
+            min="0"
+            step="0.01"
+          />
+          <span class="product-form__message"></span>
+        </div>
+      </div>
+  
+      <!-- Stock & SKU -->
+      <div class="product-form__row">
+        <div class="product-form__field">
+          <label class="product-form__label">Inventory</label>
+          <input
+            type="number"
+            class="product-form__input"
+            name="Inventory"
+            placeholder="0"
+            min="0"
+          />
+          <span class="product-form__message"></span>
+        </div>
+  
+        <div class="product-form__field">
+          <label class="product-form__label">SKU</label>
+          <input
+            type="text"
+            class="product-form__input product-form__input--disabled"
+            name="sku"
+            placeholder="LS-000-XX"
+          />
+        </div>
+      </div>
+  
+      <!-- Description -->
+      <div class="product-form__field">
+        <label class="product-form__label">Description</label>
+        <textarea
+          class="product-form__textarea product-form__input--width"
+          name="description"
+          placeholder="Enter detailed product information..."
+          rows="4"
+        ></textarea>
+        <span class="product-form__message"></span>
+      </div>
+  
+      <!-- Footer -->
+      <div class="product-form__footer">
+        <div
+          class="product-form__button product-form__button--secondary" > Cancel</div>
+        <div
+          class="product-form__button product-form__button--primary"
+        >
+          Save Product
+        </div>
+      </div>
+  
+    </form>
+  </div>
+  <!--  -->
+  <script src="./assets/animasion.js"></script>
+  <script src="./assets/handleUser.js"></script>
+  <script src="./assets/main.js"></script>
+  <script src="./assets/render.js"></script>
+  <script>
+    /* Validator cho form đăng ký */
+    validator({
+      form:'#formRegister',
+      formGroup: '.form-group',
+      errorSelector: '.form-Messege',
+      errorClass: 'invalid',
+      rules: [
+        validator.isEmail('#email'),
+        validator.isMinLength('#password', 6),
+        validator.isConfimed('#confirm-password', () => {
+          return document.querySelector('#formRegister #password').value;
+        }, 'Mật khẩu nhập lại không chính xác')
+      ],
+      onsubmit: handleRegisterSubmit
+    });
+
+    function handleRegisterSubmit (data) {
+        var registryAPI = 'http://localhost:3000/users';
+        fetch(registryAPI, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify(data)
+        })
+        .then(res => res.json())
+        .then(() => {
+          alert("Đăng ký thành công!");
+          document.getElementById('tab__registry').classList.remove('active')
+          document.getElementById("formRegister").classList.remove("active_form");
+          document.getElementById('tab__login').classList.add('active')
+          document.getElementById('formLogin').classList.add('active_form')
+        });
+    }
+  </script>
+</body>
+</html>

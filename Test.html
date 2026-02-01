@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculator FE</title>
+</head>
+<body>
+    <h2>Máy tính FE (VS Code)</h2>
+
+    <input type="number" id="a" placeholder="Số a">
+    <input type="number" id="b" placeholder="Số b">
+
+    <select id="op">
+        <option value="add">Cộng</option>
+        <option value="sub">Trừ</option>
+        <option value="mul">Nhân</option>
+        <option value="div">Chia</option>
+    </select>
+
+    <button onclick="calculate()">Tính</button>
+
+    <h3>Kết quả: <span id="result"></span></h3>
+
+    <script>
+        function calculate() {
+            const a = document.getElementById("a").value;
+            const b = document.getElementById("b").value;
+            const op = document.getElementById("op").value;
+
+            fetch(`http://localhost:5116/api/values?a=${a}&b=${b}&op=${op}`)
+                .then(res => res.text())
+                .then(data => {
+                    document.getElementById("result").innerText = data;
+                })
+                .catch(err => {
+                    alert("Lỗi kết nối API");
+                });
+        }
+    </script>
+</body>
+</html>
